@@ -1,6 +1,6 @@
 [package]
 name = "cb2crypt"
-version = "2.0.0"
+version = "2.0.1"
 description = "App to decrypt & encrypt any cheat code for CodeBreaker PS2"
 authors = ["Mathias Lafeldt <mathias.lafeldt@gmail.com>"]
 license = "MIT OR Apache-2.0"
