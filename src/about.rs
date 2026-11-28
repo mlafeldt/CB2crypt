@@ -51,7 +51,7 @@ impl Widget for About {
         let version = env!("CARGO_PKG_VERSION");
         let lines = [
             format!("CodeBreaker PS2 Crypto Program v{version}"),
-            "Copyright (C) 2006-2026 misfire".to_string(),
+            "Rebuilt for its 20th anniversary".to_string(),
         ];
         for (line, text) in lines.iter().enumerate() {
             painter.text(x + TEXT_X, y + 14 + line as i32 * LINE_H, text, size, theme.text);
