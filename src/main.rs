@@ -380,8 +380,8 @@ fn window() -> (WindowConfig, impl Widget, Ui) {
             |_, h| Rect::new(MARGIN + BUTTON_W + 6, buttons_y(h), BUTTON_W, BUTTON_H),
         )
         .add(
-            Button::new(NOWHERE, "Reformat only").on_click(ui.on_button(|ui| ui.crypt(Mode::Reformat))),
-            |_, h| Rect::new(MARGIN + 2 * (BUTTON_W + 6), buttons_y(h), 112, BUTTON_H),
+            Button::new(NOWHERE, "Reformat").on_click(ui.on_button(|ui| ui.crypt(Mode::Reformat))),
+            |_, h| Rect::new(MARGIN + 2 * (BUTTON_W + 6), buttons_y(h), BUTTON_W, BUTTON_H),
         )
         // Tab goes on in the order of the Windows program's dialog, which is
         // not the one the controls are laid out in.
@@ -481,7 +481,7 @@ fn menu_bar(ui: &Ui) -> MenuBar {
                 // shortcut should say so, as the buttons do.
                 item("&Decrypt", |ui, _| ui.crypt(Mode::Decrypt)).with_accel(Accel::primary('d')),
                 item("&Encrypt", |ui, _| ui.crypt(Mode::Encrypt)).with_accel(Accel::primary('e')),
-                item("&Reformat Only", |ui, _| ui.crypt(Mode::Reformat)).with_accel(Accel::primary('r')),
+                item("&Reformat", |ui, _| ui.crypt(Mode::Reformat)).with_accel(Accel::primary('r')),
             ],
         ))
         .add_menu(Menu::new(
